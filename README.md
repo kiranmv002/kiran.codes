@@ -313,6 +313,6 @@ files → `index.html` `style.css` `script.js`
 
 ---
 
-day 23 done. portfolio is getting more and more polished 🔥
+day 24 done. portfolio is getting more and more polished 🔥
 
 — Kiran, B.Tech CSE 2nd year 🎓
