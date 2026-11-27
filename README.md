@@ -310,6 +310,7 @@ files → `index.html` `style.css` `script.js`
 | day 21 | github activity section | ✅ done |
 | day 22 | testimonials section | ✅ done |
 | day 23 | learning timeline | ✅ done |
+| day 24 | 
 
 ---
 
