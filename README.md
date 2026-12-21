@@ -281,6 +281,12 @@ files → `index.html` `style.css` `script.js`
 - works alongside existing scroll to top ring
 - smooth 0.1s transition
 
+### ✅ day 25 — currently learning section
+files → `index.html` `style.css`
+
+- added currently learning section before testimonials
+- 6 cards — react node dsa javascript mongodb python
+
 ---
 
 ## 📊 progress
